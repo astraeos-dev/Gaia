@@ -249,6 +249,48 @@
   }
 }
 
+@layer components {
+  /*
+   * Le logo Astræos se trace une fois (src/components/Astraeos.jsx) : la marque d'un seul geste, son point d'or, puis
+   * les lettres, de la marque vers les bords. Mêmes temps que les fichiers de public/astraeos/. Au repos rien n'est
+   * caché : sans animation, le logo est complet.
+   */
+  .astraeos-anime .astraeos-trait {
+    animation: astraeos-trait 1.3s cubic-bezier(0.45, 0, 0.55, 1) 0.2s backwards;
+  }
+  .astraeos-anime .astraeos-point {
+    animation: astraeos-point 0.4s cubic-bezier(0.3, 1.6, 0.6, 1) 1.45s backwards;
+  }
+  .astraeos-anime .astraeos-lettre {
+    animation: astraeos-lettre 0.5s ease-out calc(1.7s + var(--rang) * 0.1s) backwards;
+  }
+  @keyframes astraeos-trait {
+    from {
+      stroke-dasharray: 1 1.1;
+      stroke-dashoffset: 1.005;
+    }
+    to {
+      stroke-dasharray: 1 1.1;
+      stroke-dashoffset: 0;
+    }
+  }
+  @keyframes astraeos-point {
+    from {
+      transform: scale(0);
+    }
+  }
+  @keyframes astraeos-lettre {
+    from {
+      opacity: 0;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .astraeos-anime * {
+      animation: none !important;
+    }
+  }
+}
+
 @layer utilities {
   /* Ciel étoilé discret (fond du bandeau d'accueil) */
   .bg-stars {

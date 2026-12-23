@@ -1,8 +1,8 @@
 <p align="center"><img src="public/favicon.svg" width="128" height="128" alt="Gaïa"></p>
 
-# Gaïa — les projets d'Astraeos
+# Gaïa — les projets d'Astræos
 
-> Le site des projets d'Astraeos, et plus de quatre-vingts outils qui fonctionnent entièrement dans le navigateur.
+> Le site des projets d'Astræos, et plus de quatre-vingts outils qui fonctionnent entièrement dans le navigateur.
 
 [![Déploiement](https://github.com/astraeos-dev/Gaia/actions/workflows/deploy.yml/badge.svg)](https://github.com/astraeos-dev/Gaia/actions/workflows/deploy.yml)
 [![Licence MIT](https://img.shields.io/github/license/astraeos-dev/Gaia?label=licence)](LICENSE)
@@ -12,7 +12,9 @@
 **Visiter** : https://astraeos-dev.github.io/Gaia/. Une idée, un problème ?
 [Ouvrir une demande](https://github.com/astraeos-dev/Gaia/issues/new/choose).
 
-**Projet actif** · le site des projets d'Astraeos : [Céleste](https://github.com/astraeos-dev/Celeste_App) ·
+<a href="https://astraeos-dev.github.io/Gaia/"><img src="public/astraeos/astraeos-signature.svg" height="48" alt="Astræos"></a>
+
+**Projet actif** · le site des projets d'Astræos : [Céleste](https://github.com/astraeos-dev/Celeste_App) ·
 [Ganymede](https://github.com/astraeos-dev/Ganymede) · [Céleste pour Home Assistant](https://github.com/astraeos-dev/Celeste_HA) ·
 [Helios](https://github.com/astraeos-dev/Helios) · [Météo & Confort](https://github.com/astraeos-dev/meteo_confort) ·
 [astraeos-astro](https://github.com/astraeos-dev/astraeos-astro) · [Océanos](https://github.com/astraeos-dev/Oc-anos)
@@ -21,10 +23,10 @@
 
 ## Présentation
 
-Le site qui réunit les projets d'Astraeos, **un projet par section** : Céleste (l'observatoire astronomique pour
+Le site qui réunit les projets d'Astræos, **un projet par section** : Céleste (l'observatoire astronomique pour
 Windows), Ganymède (l'application Android de calcul et ses outils web), les intégrations Home Assistant Céleste,
 Helios et Météo & Confort, et la bibliothèque astraeos-astro. Dans la mythologie grecque, Gaïa est la Terre mère,
-ancêtre des Titans : Astraeos, le Titan des étoiles, est son petit-fils.
+ancêtre des Titans : Astræos, le Titan des étoiles, est son petit-fils.
 
 Le site offre aussi plus de quatre-vingts outils qui fonctionnent entièrement dans le navigateur, rangés en quatre
 espaces : l'Astronomie vient de Céleste, l'Électronique, les Sciences et le Pratique de Ganymède.
@@ -45,6 +47,14 @@ garder la vision de nuit), les polices IBM Plex, et un logo fait d'une lettre à
 couleurs sont des variables CSS (`src/index.css`) que Tailwind lit (`tailwind.config.js`) ; le logo, le G de Gaïa
 et son point, est dessiné par `scripts/make-logo.py` (`public/favicon.svg`, `public/gaia.svg`), comme les logos
 des projets (`public/projets/`) : leur lettre à l'encre et un point d'or.
+
+Le logo d'Astræos signe tous les projets : le nom complet, dont le æ est un « ə » et un « e » liés, ou ce symbole
+seul. `scripts/make-astraeos.py` le dessine, fixe et animé (il se trace d'un seul geste, puis viennent le point d'or et
+les lettres) et écrit :
+
+- `public/astraeos/`, les fichiers à reprendre ailleurs : logo, symbole, icône, avatar, versions animées, et
+  `astraeos-signature.svg`, la signature des README, placée au-dessus de la ligne qui présente la famille de projets ;
+- `src/components/astraeos-mark.json`, les tracés du composant `Astraeos`, qui suit le thème du site.
 
 ## Ajouter un projet
 
