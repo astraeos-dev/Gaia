@@ -5,6 +5,6 @@ import { SITE } from '../config/site'
 export function useDocumentTitle(title) {
   useEffect(() => {
     if (title === null) return
-    document.title = title ? `${title} — ${SITE.name}` : `${SITE.name} — ${SITE.tagline.toLowerCase()}`
+    document.title = title ? `${title} — ${SITE.name}` : `${SITE.name} — ${SITE.tagline.charAt(0).toLowerCase()}${SITE.tagline.slice(1)}`
   }, [title])
 }

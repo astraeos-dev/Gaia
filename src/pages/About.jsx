@@ -5,6 +5,7 @@ import { DOMAINS, TOOLS, toolsOfDomain } from '../registry'
 import { useDocumentTitle } from '../hooks/useDocumentTitle'
 import SectionTitle from '../components/SectionTitle'
 import ProjectCard from '../components/ProjectCard'
+import Astraeos from '../components/Astraeos'
 import { Logo } from '../components/Brand'
 
 export default function About() {
@@ -16,7 +17,7 @@ export default function About() {
         <p className="flex items-center gap-4">
           <Logo size={56} className="shrink-0" />
           <span>
-            {SITE.name} réunit les projets d’Astraeos : pour chacun, ce qu’il fait, comment l’installer et sa documentation. Dans la mythologie grecque, Gaïa est la Terre mère, l’ancêtre des Titans : Astraeos, le Titan des
+            {SITE.name} réunit les projets d’Astræos : pour chacun, ce qu’il fait, comment l’installer et sa documentation. Dans la mythologie grecque, Gaïa est la Terre mère, l’ancêtre des Titans : Astræos, le Titan des
             étoiles et du crépuscule, est son petit-fils. Elle porte ici tous les projets.
           </span>
         </p>
@@ -31,6 +32,13 @@ export default function About() {
           Les couleurs, les polices et le logo suivent la charte Astræos, celle de Céleste : trois thèmes (Jour, Nuit et Observation,
           rouge pour garder la vision de nuit), les polices IBM Plex, une lettre à l’encre et une étoile d’or.
         </p>
+        <div className="flex flex-col gap-8 py-6 sm:flex-row sm:items-center">
+          <Astraeos animated className="h-10 shrink-0 self-start text-night-900 dark:text-night-100 sm:self-center" />
+          <p>
+            Le logo d’Astræos signe tous les projets. Son æ est un «&nbsp;ə&nbsp;» et un «&nbsp;e&nbsp;» liés, tracés d’un seul
+            geste ; une étoile d’or se lève au-dessus.
+          </p>
+        </div>
         <ul className="grid gap-1 text-sm sm:grid-cols-2">
           {DOMAINS.map((d) => (
             <li key={d.id}>
@@ -43,7 +51,7 @@ export default function About() {
       </div>
 
       <section className="mt-14">
-        <SectionTitle kicker="Les projets" title="Les projets d’Astraeos" />
+        <SectionTitle kicker="Les projets" title="Les projets d’Astræos" />
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {ACTIVE_PROJECTS.map((p) => (
             <ProjectCard key={p.id} project={p} />

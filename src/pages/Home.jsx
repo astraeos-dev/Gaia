@@ -10,6 +10,7 @@ import ToolCard from '../components/ToolCard'
 import ProjectCard from '../components/ProjectCard'
 import Loader from '../components/Loader'
 import ErrorBoundary from '../components/ErrorBoundary'
+import Astraeos from '../components/Astraeos'
 import { Logo } from '../components/Brand'
 
 // Chargé à part : le moteur astronomique ne pèse pas sur le premier affichage.
@@ -32,11 +33,12 @@ export default function Home() {
         <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-[1.15fr_1fr] lg:px-8 lg:py-20">
           <div>
             <p className="flex items-center gap-3 text-sm font-medium uppercase tracking-[0.2em] text-accent-400">
-              <Logo size={40} className="[&_path]:stroke-night-100 [&_polygon]:fill-accent-400" /> {SITE.name}
+              <Logo size={40} className="[&_circle]:fill-accent-400 [&_path]:stroke-night-100" /> {SITE.name}
             </p>
-            <h1 className="mt-5 text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
-              Les projets d’Astraeos,
-              <br />
+            {/* Le logo tient lieu de nom : autour de lui, un vide de la hauteur du æ (charte Astræos). */}
+            <h1 className="mt-6 text-3xl font-bold leading-tight tracking-tight sm:text-4xl">
+              Les projets
+              <Astraeos animated className="my-11 block h-14 sm:my-12 sm:h-16 [&_circle]:fill-accent-400" />
               <span className="text-accent-400">du ciel au calcul.</span>
             </h1>
             <p className="mt-5 max-w-xl text-lg text-night-200">{SITE.description}</p>
@@ -73,7 +75,7 @@ export default function Home() {
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <section className="pt-14">
-          <SectionTitle kicker="Les projets" title="Ce que fait Astraeos">
+          <SectionTitle kicker="Les projets" title="Ce que fait Astræos">
             Des applications, des intégrations Home Assistant et une bibliothèque, toutes open source, sous licence MIT.
           </SectionTitle>
           <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">

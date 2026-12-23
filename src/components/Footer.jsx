@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { SITE } from '../config/site'
 import { ACTIVE_PROJECTS } from '../data/projects'
 import { DOMAINS, TOOLS, rubriquePath } from '../registry'
+import Astraeos from './Astraeos'
 import { Logo } from './Brand'
 
 export default function Footer() {
@@ -73,15 +74,22 @@ export default function Footer() {
           . Taux de change : Banque centrale européenne.
         </div>
       </div>
-      <div className="border-t border-night-200 py-4 text-center text-xs text-night-500 dark:border-night-800">
-        © {new Date().getFullYear()} {SITE.name} ·{' '}
-        <Link to="/a-propos" className="hover:text-accent-600">
-          À propos
-        </Link>{' '}
-        ·{' '}
-        <a href={SITE.repo} className="hover:text-accent-600">
-          Code source
-        </a>
+      <div className="border-t border-night-200 dark:border-night-800">
+        <div className="mx-auto flex max-w-7xl flex-col items-center gap-6 px-4 py-6 text-xs text-night-500 sm:flex-row sm:justify-between sm:px-6 lg:px-8">
+          <a href={SITE.github} title="Astræos sur GitHub" className="text-night-900 dark:text-night-100">
+            <Astraeos className="h-7" />
+          </a>
+          <p>
+            © {new Date().getFullYear()} {SITE.name} ·{' '}
+            <Link to="/a-propos" className="hover:text-accent-600">
+              À propos
+            </Link>{' '}
+            ·{' '}
+            <a href={SITE.repo} className="hover:text-accent-600">
+              Code source
+            </a>
+          </p>
+        </div>
       </div>
     </footer>
   )
